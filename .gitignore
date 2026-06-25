@@ -1,0 +1,9 @@
+# Root ignore
+.DS_Store
+node_modules/
+*.log
+
+# Do not track generated build artifacts
+backend/target/
+frontend/.next/
+frontend/node_modules/
